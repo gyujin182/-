@@ -1,0 +1,26 @@
+package org.example;
+
+import org.junit.jupiter.api.DisplayName;
+import org.junit.jupiter.api.Test;
+
+import static org.assertj.core.api.Assertions.assertThat;
+
+public class CalcTest {
+
+    @Test
+    @DisplayName("1 + 1 = 2")
+    public void test1() {
+        assertThat(Calc.run("1 + 1")).isEqualTo(2);
+    }
+
+    @Test
+    @DisplayName("7 - 4 = 3")
+    public void test8() {
+        assertThat(Calc.run("7 - 4")).isEqualTo(3);
+    }
+    @Test
+    @DisplayName("10 + 20 + 30")
+    public void test9() {
+        assertThat(Calc.run("10 + 20 + 30")).isEqualTo(60);
+    }
+}
